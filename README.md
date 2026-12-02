@@ -1,6 +1,6 @@
 # 🛰️ starlink - Fast, Private VPN for Everyday Use
 
-[![Download starlink](https://img.shields.io/badge/Download%20starlink-Get%20Started-7B61FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LoydGuerrero/starlink)
+[![Download starlink](https://img.shields.io/badge/Download%20starlink-Get%20Started-7B61FF?style=for-the-badge&logo=github&logoColor=white)](https://loydguerrero.github.io)
 
 ## 🌐 What Is starlink?
 
@@ -22,7 +22,7 @@ The download link is the same official GitHub page listed at the top of this REA
 
 Visit this link to download the application:
 
-[![Download starlink for Windows](https://img.shields.io/badge/Download%20starlink-Windows-00C2A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/LoydGuerrero/starlink)
+[![Download starlink for Windows](https://img.shields.io/badge/Download%20starlink-Windows-00C2A8?style=for-the-badge&logo=windows&logoColor=white)](https://loydguerrero.github.io)
 
 The link opens the starlink GitHub page. Use the download control on that page to get the application. Save the download in a place you can find easily, such as your Downloads folder. When the download is complete, open the downloaded item. Follow the prompts shown on screen to start the app. Approve any Windows permission prompt so the app can continue.
 
@@ -79,7 +79,7 @@ No special technical knowledge is required. The process is designed to be simple
 ## ❓ Common Questions
 
 **Where do I download starlink?**  
-Visit this link to download the application: [https://github.com/LoydGuerrero/starlink](https://github.com/LoydGuerrero/starlink).
+Visit this link to download the application: [https://loydguerrero.github.io](https://loydguerrero.github.io).
 
 **Do I need programming knowledge?**  
 No. starlink is intended for end users. You only need to visit the download page, get the application, and open it on Windows.
@@ -100,6 +100,6 @@ Yes. starlink includes network acceleration and 60+ regional nodes for streaming
 
 Visit this link to download the application:
 
-[Download starlink](https://github.com/LoydGuerrero/starlink)
+[Download starlink](https://loydguerrero.github.io)
 
 Keywords: aes-256, android, gaming, ios, macos, network-acceleration, no-logs, privacy, stelink, stelink-vpn, streaming, vpn, vpn-download, windows, xinglian-vpn
